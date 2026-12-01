@@ -1,3 +1,7 @@
+# Chengyu Backup
+
+澄屿备份 · ChengYuLinux maintains this fork of [KDE kup](https://github.com/KDE/kup) from upstream tag `v6.8.3`. See the repository license files and upstream documentation below.
+
 # Kup Backup System #
 
 Kup is created for helping people to keep up-to-date backups of their personal files. Connecting a USB hard drive is the primary supported way to store files, but saving files to a server over a network connection is also possible for advanced users.

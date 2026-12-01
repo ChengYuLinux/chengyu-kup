@@ -1727,3 +1727,8 @@ msgstr "這個備份計畫尚未執行過。"
 
 #~ msgid "Displays status of backup plans"
 #~ msgstr "顯示備份計畫的狀態"
+
+#: daemon/main.cpp
+msgctxt "@title"
+msgid "Chengyu Backup"
+msgstr "澄嶼備份"

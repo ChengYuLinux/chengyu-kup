@@ -1580,3 +1580,8 @@ msgstr "剩余空间：%1"
 msgctxt "@label"
 msgid "This backup plan has never been run."
 msgstr "这个备份计划从未运行过。"
+
+#: daemon/main.cpp
+msgctxt "@title"
+msgid "Chengyu Backup"
+msgstr "澄屿备份"
