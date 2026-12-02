@@ -20,6 +20,9 @@
 int main(int pArgCount, char **pArgArray)
 {
     QApplication lApp(pArgCount, pArgArray);
+    if (qEnvironmentVariableIntValue("CHENGYU_SESSION") == 1) {
+        lApp.setStyle(QStringLiteral("ChengyuSuite"));
+    }
 
     KLocalizedString::setApplicationDomain("kup");
 
