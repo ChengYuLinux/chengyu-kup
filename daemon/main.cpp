@@ -17,6 +17,9 @@
 int main(int argc, char *argv[])
 {
     QApplication lApp(argc, argv);
+    if (qEnvironmentVariableIntValue("CHENGYU_SESSION") == 1) {
+        lApp.setStyle(QStringLiteral("ChengyuSuite"));
+    }
     QApplication::setQuitOnLastWindowClosed(false);
     QApplication::setQuitLockEnabled(false);
 
